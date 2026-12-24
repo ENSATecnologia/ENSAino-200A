@@ -20,6 +20,12 @@ O repositório serve como referência de engenharia para revisar o hardware, fab
 - `ENSAino200APCB/`: arquivos da placa, documentação técnica e materiais de fabricação.
 - `LICENSE`: licença do repositório.
 
+### Versão da Placa
+
+- Gerber vigente no repositório: `PCU-IOT-200A V1.1`, gerado em 13/07/2018. `PCU-IOT-200A` é o nome de projeto da ENSAino-200A. O esquema ainda traz a revisão `V1.0` no quadro de título.
+- Este repositório contém só hardware; não há firmware aqui.
+- `ENSAino-200A - Pinout.h` traz a pinagem do ATmega2561, conferida com as redes do esquema.
+
 ### Validação
 
 1. Confira a versão do projeto antes da fabricação.
@@ -59,6 +65,12 @@ The repository is an engineering reference for hardware review, board manufactur
 - `ENSAino200APCB/`: board files, technical documentation, and manufacturing material.
 - `LICENSE`: repository license.
 
+### Board Version
+
+- Gerber files in this repository: `PCU-IOT-200A V1.1`, generated on July 13, 2018. `PCU-IOT-200A` is the design name of the ENSAino-200A. The schematic title block still shows revision `V1.0`.
+- This repository contains hardware only; there is no firmware here.
+- `ENSAino-200A - Pinout.h` holds the ATmega2561 pinout, checked against the schematic nets.
+
 ### Validation
 
 1. Check the project version before manufacturing.
@@ -75,16 +87,3 @@ The repository is an engineering reference for hardware review, board manufactur
 ### License
 
 See the `LICENSE` file in this repository.
-
-### Auditoria / Audit
-#### PT-BR
-- O maior ganho ainda vem de reduzir String e alocacao dinamica nos caminhos mais frequentes.
-- Vale centralizar contrato de protocolo, limites de buffer e configuracao persistida.
-- Revisar estados paralelos e variantes legadas para evitar manutencao duplicada.
-- Prioridade pratica: manter o caminho critico simples, previsivel e com menos heap.
-#### EN
-- The biggest remaining win is to reduce String and dynamic allocation in the hottest paths.
-- Keep the protocol contract, buffer limits and persisted configuration centralized.
-- Review parallel states and legacy variants to avoid duplicate maintenance.
-- Practical priority: keep the critical path simple, predictable and with less heap pressure.
-
